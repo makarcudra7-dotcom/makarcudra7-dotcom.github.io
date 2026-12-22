@@ -1416,9 +1416,9 @@
   "mikrofibra-vmesto-vafelnyh-polotenets": {
     "status": "error",
     "errors": [
-      "страница недоступна: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "страница недоступна: HTTPError: HTTP Error 404: Not Found"
     ],
-    "checkedAt": "2026-12-21T19:06:25.078676Z"
+    "checkedAt": "2026-12-22T01:31:19.955591Z"
   },
   "yabloki-ili-grushi-chto-poleznee": {
     "status": "error",
